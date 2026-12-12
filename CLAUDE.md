@@ -34,7 +34,7 @@
 
 ## 3. 記事の必須schema（厳守）
 
-`src/content/config.ts` で notes コレクションは以下のように定義されています：
+`src/content.config.ts` で notes コレクションは以下のように定義されています：
 
 ```typescript
 schema: z.object({
@@ -101,7 +101,7 @@ status: "published"
 
 ### Step 2: 既存記事のschema規格を参照
 - `head -15 src/content/notes/ai-agent-strategy-2026.md` で公開済み記事のfrontmatterを確認
-- `cat src/content/config.ts` で schema を再確認
+- `cat src/content.config.ts` で schema を再確認
 
 ### Step 3: frontmatterをschemaに適合
 - 上記の7必須キーに合わせて整形
@@ -142,9 +142,9 @@ frontmatterの書き方で迷ったら、以下の順に既存記事を参照す
 
 1. `src/content/notes/ai-agent-strategy-2026.md`（直近の published 記事）
 2. `src/content/notes/notebooklm-mcp-cli.md`（draft 記事の例）
-3. `src/content/config.ts`（schema定義の正本）
+3. `src/content.config.ts`（schema定義の正本）
 
-矛盾があれば `config.ts` が正。
+矛盾があれば `content.config.ts` が正。
 
 ---
 
@@ -209,7 +209,7 @@ git push origin main
 
 | 状況 | 参照 |
 |---|---|
-| schema詳細 | `src/content/config.ts` |
+| schema詳細 | `src/content.config.ts` |
 | 既存記事例 | `src/content/notes/ai-agent-strategy-2026.md` |
 | 全体的な投稿手順書 | （別途保管されている `yk-memo-publish-guide-v2.md`） |
 | 執筆フェーズ | `blog-project` リポジトリの `CLAUDE.md` v2 |
